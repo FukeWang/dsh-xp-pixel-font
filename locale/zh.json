@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "XP 点阵字体",
+    "description": "内置开源的 12px 点阵字体，只在 XP Luna 主题启用时接管文字字体栈，让 Windows、macOS、Linux 上都呈现一致的 XP 点阵文字，而不是取决于系统装了哪些字体。",
+    "detail": "docs/DETAIL.md"
+  }
+}
