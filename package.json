@@ -1,0 +1,54 @@
+{
+  "name": "dsh-xp-pixel-font",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bundles an open-source 12px pixel font and applies it only while the XP Luna theme is active, so the XP text look is consistent on Windows, macOS and Linux.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "font.woff2",
+    "LICENSE-OFL.txt",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "FuKeWang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FuKeWang/dsh-xp-pixel-font.git"
+  },
+  "homepage": "https://github.com/FuKeWang/dsh-xp-pixel-font#readme",
+  "bugs": {
+    "url": "https://github.com/FuKeWang/dsh-xp-pixel-font/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "xp",
+    "theme",
+    "pixel-font"
+  ]
+}
