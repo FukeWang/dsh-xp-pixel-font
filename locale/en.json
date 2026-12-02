@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "XP pixel font",
+    "description": "Bundles an open-source 12 px pixel font and applies it only while the XP Luna theme is active, so the Windows XP text look is identical on Windows, macOS and Linux instead of depending on installed system fonts.",
+    "detail": "docs/DETAIL.md"
+  }
+}
